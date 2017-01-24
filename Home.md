@@ -224,7 +224,7 @@ block main
      <p data-height="300" data-theme-id="light" data-slug-hash="dOQZyp" data-default-tab="result" data-user="HTML5-Noveo-SU" data-embed-version="2" data-pen-title="Profile theme" class="codepen">See the Pen <a href="http://codepen.io/HTML5-Noveo-SU/pen/dOQZyp/">Profile theme</a> by HTML Five Noveo Software University (<a href="http://codepen.io/HTML5-Noveo-SU">@HTML5-Noveo-SU</a>) on <a href="http://codepen.io">CodePen</a>.</p>
 ```
 
-Внимание! Если автоматически скопировался тег <script>, его нужно удалить.
+Внимание! Если автоматически скопировался тег `<script>`, его нужно удалить.
 
 ### 4.2. Добавить кодпен только для **обычного режима**
 
