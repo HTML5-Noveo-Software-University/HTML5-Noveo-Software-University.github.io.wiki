@@ -1,10 +1,10 @@
-1. [Список лекций](https://github.com/HTML5-Noveo-Software-University/cources/wiki#1-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%BB%D0%B5%D0%BA%D1%86%D0%B8%D0%B9)
+1. [Список лекций](https://github.com/HTML5-Noveo-Software-University/cources/wiki/1-3#1-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%BB%D0%B5%D0%BA%D1%86%D0%B8%D0%B9)
     
     1.1. Обновление информации
 
     1.2. Ссылки, якоря
 
-1. [Режимы лейаута](https://github.com/HTML5-Noveo-Software-University/cources/wiki#2-%D0%A0%D0%B5%D0%B6%D0%B8%D0%BC%D1%8B-%D0%BB%D0%B5%D0%B9%D0%B0%D1%83%D1%82%D0%B0)
+1. [Режимы лейаута](https://github.com/HTML5-Noveo-Software-University/cources/wiki/1-3#2-%D0%A0%D0%B5%D0%B6%D0%B8%D0%BC%D1%8B-%D0%BB%D0%B5%D0%B9%D0%B0%D1%83%D1%82%D0%B0)
 
     2.1. Блоки, которые скрыты в **режиме слайдов**
 
@@ -12,7 +12,7 @@
 
     2.3. Стартовый слайд
 
-1. [Режим слайдов](https://github.com/HTML5-Noveo-Software-University/cources/wiki#3-%D0%A0%D0%B5%D0%B6%D0%B8%D0%BC-%D1%81%D0%BB%D0%B0%D0%B9%D0%B4%D0%BE%D0%B2)
+1. [Режим слайдов](https://github.com/HTML5-Noveo-Software-University/cources/wiki/1-3#3-%D0%A0%D0%B5%D0%B6%D0%B8%D0%BC-%D1%81%D0%BB%D0%B0%D0%B9%D0%B4%D0%BE%D0%B2)
     3.1. Заголовки
 
     3.1. Навигация
