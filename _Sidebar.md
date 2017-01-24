@@ -1,38 +1,37 @@
-1. List of lectures
+1. [Список лекций](https://github.com/HTML5-Noveo-Software-University/cources/wiki#1-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%BB%D0%B5%D0%BA%D1%86%D0%B8%D0%B9)
+    1.1. Обновление информации
 
-    1.1. Updating infos
+    1.2. Ссылки, якоря
 
-    1.2. Anchors
+1. Режимы лейаута
 
-1. Layout modes
+    2.1. Блоки, которые скрыты в **режиме слайдов**
 
-    2.1. Blocks that are hidden in **slides mode**
+    2.2. Блоки, которые видны только в **режиме слайдов**
 
-    2.2. Blocks that are visible only in **slides mode**
+    2.3. Стартовый слайд
 
-    2.3. Main slide
+1. Режим слайдов
 
-1. Slides mode
+    3.1. Заголовки
 
-    3.1. Heading
+    3.1. Навигация
 
-    3.1. Navigation
+    3.1. Особенности верстки: высота, размер шрифта
 
-    3.1. Height, layout and font-size
-
-    3.1. 2 columns
+    3.1. Две колонки
 
 1. Codepen iframes
 
-    4.1. Add codepen for both **regular** and **slides modes**
+    4.1. Добавить кодпен и для **обычного режима** и для **режима слайдов**
 
-    4.2. Add codepen for **regular mode** only
+    4.2. Добавить кодпен только для **обычного режима**
 
-    4.3. Add codepen for **slides mode** only
+    4.3. Добавить кодпен только для **режима слайдов**
 
-    4.4. How codepen is styled
+    4.4. Особенности стилизации кодпена
 
-1. Syntax highlighting
+1. Подсветка синтаксиса
 
     5.1. HTML
 
@@ -44,7 +43,7 @@
 
     5.5. JavaScript
 
-1. Console highlighting
+1. Подсветка консоли
 
 1. Блочный текст
 
