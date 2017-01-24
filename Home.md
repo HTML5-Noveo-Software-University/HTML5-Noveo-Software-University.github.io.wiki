@@ -1,18 +1,92 @@
 # Cources - writing lectures
 
-For lectures all you need to change:
-* theme configuration in `dev\pug\lectures\themes`
-* lecture page itself in `dev\pug\pages`
-
-
-***
-
-
 ## 1. Список лекций
 
 ### 1.1. Обновление информации
 
+Чтобы отредактировать лекцию, надо изменить:
+* конфигурацию темы в `dev\pug\lectures\themes`
+* саму лекцию в `dev\pug\pages`
+
+#### Пример
+
+Конфигурация темы в `dev\pug\lectures\themes\html-basics.pug`
+
+```
+-
+    var htmlBasics = {
+        page: 'html-basics',
+        href: 'html-basics.html',
+        title: 'Основы HTML',
+        tech: ['html'],
+        subthemes: {
+            structure: {
+                title: 'Структура HTML документа',
+                href: 'structure'
+            },
+            semantics: {
+                title: 'Семантика верхнего уровня. Блочные теги.',
+                href: 'semantics'
+            }
+        }
+    }
+
+```
+
+**htmlBasics** - название переменной. Используется в списке лекций `dev\pug\lectures\lectures-list.pug` и на странице лекции 
+`dev\pug\pages\html-basics.pug`
+
+**page: 'html-basics'** - служебное название страницы. Используется в проверках на текущую страницу.
+
+**href: 'html-basics.html'** - адрес страницы. Используется в списке лекций.
+
+**title: 'Основы HTML'** - название темы
+
+**tech: ['html']** - список технологий, по которым можно отфильтровать тему. Рекомендуется указывать от 1 до 3 технологий. Возможные варианты см в `dev\pug\lectures\lectures-list.pug` 
+
+**subthemes** - подтемы. Формат хеша нужен для удобного обращения к названию подтем из страницы лекции (например, для заголовков)
+
+**title** - название подтемы
+
+**href** - айдишник подтемы. Используется в списке лекций в ссылках-якорях, на странице темы в качестве айдишников для слайдов.
+
 ### 1.2. Ссылки, якоря
+
+В списке лекций ссылки-якоря создаются автоматически, на основании конфигурации темы.
+На странице лекции айдишники нужно проставлять вручную. 
+Не у каждого слайда должен быть айдишник.
+
+#### Пример
+
+На странице лекции инклюдится конфигурация. Создаются служебные переменные для более универсального доступа (не нужно помнить, что на данной странице конфигурация лежит именно в htmlBasics):
+
+```
+block layout-settings
+    include ../lectures/themes/html-basics.pug
+    - var conf = htmlBasics;
+    - var pageTitle = conf.title;
+    - var pageType = 'lecture'
+    - var currentPage = conf.page;
+    - var subthemes = conf.subthemes;
+```
+
+Далее в теле страницы инклюдятся миксины. 
+
+```
+block main
+    include ../base/mixins/mixin-slides.pug
+    main.main
+        .slides-wrap
+            //- Этот слайд с айдишником, на него можно ссылаться
+            .slide(id=subthemes.structure.href)
+                h2.h2.-subtheme-h= subthemes.structure.title
+
+            //- Этот слайд без айдишника. Он служебный, т.к. на первый все не помещается в режиме лекций.
+            //- Заголовок этого слайда виден только в режиме слайдов
+            .slide
+                h2.h2.-subtheme-h.-visible-on-slide= subthemes.structure.title
+                    
+```
 
 ## 2. Режимы лейаута
 
