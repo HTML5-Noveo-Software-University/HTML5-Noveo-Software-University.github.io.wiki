@@ -355,34 +355,177 @@ Escaping происходит автоматически внутри микси
 
 ### 8.1. Зачеркнутый текст
 
+```
++strike(' strike text ')
+```
+
 ### 8.2. Жирный без семантического значения
+
+```
++bold-no-sematics(' bold no sematics text ')
+```
 
 ### 8.3. Жирный со значением "обратите внимание"
 
+```
++bold-sematics-attention(' bold sematics attention text ')
+```
+
 ### 8.4. Жирный со значением "очень важная информация"
+
+```
++bold-sematics-super-important(' bold sematics super important text ')
+```
 
 ### 8.5. Курсив без семантического значения
 
+```
++italic-no-sematics(' italic no sematics text ')
+```
+
 ### 8.6. Курсив со значеним "другая интонация"
+
+```
++italic-sematics-intonation(' italic sematics intonation text ')
+```
 
 ### 8.7. Курсив со значением "важная информация"
 
+```
++italic-sematics-important(' italic sematics important text ')
+```
+
 ### 8.8. Миксин First letter capitalize
+
+```
++capitalizeFirst('text')
+```
 
 ## 9. Ссылки на источники и список полезностей
 
 ### 9.1. Оформление списка полезных источников
 
+В блоке с переменными рекомендуется определить переменную со списком источников. Например:
+
+```
+  -
+      var listToRead = [{
+          id: "toRead-1",
+          title: "Mozilla Developers Network ",
+          href: "https://developer.mozilla.org/ru/docs/Web/HTML"
+      }, {
+          id: "",
+          title: "Udacity",
+          href: "https://www.udacity.com/course/building-high-conversion-web-forms--ud890"
+      }, {
+          id: "",
+          title: "CSS Tricks",
+          href: "https://css-tricks.com/almanac/properties/u/user-select/"
+
+      }, {
+          id: "",
+          title: "Can I use",
+          href: "http://caniuse.com/#search=h"
+      }, {
+          id: "",
+          title: "github",
+          href: "https://github.com/pugjs/pug/issues/1900"
+      }, {
+          id: "",
+          title: "youtube",
+          href: "https://www.youtube.com/watch?v=fGqUzrs09vs"
+      }, {
+          id: "",
+          title: "Custom link doesn't have icon",
+          href: "custom"
+      }, {
+          id: "",
+          title: "W3C",
+          href: "https://www.w3.org/TR/html5/text-level-semantics.html#the-dfn-element"
+      }, {
+          id: "",
+          title: "Simple text",
+          href: "#"
+      }]
+```
+
+На последнем слайде использовать миксин:
+
+```
+.slide
+    +toRead("Полезные ссылки", listToRead)
+```
+
+Вместо заголовка можно передать пустую строку, тогда заголовок не будет выведен.
+
+В зависимости от того, какой адрес у источника, может показываться иконка:
+
+![](http://image.prntscr.com/image/9a4630b6edbf4974889c7c3c03dd5e95.png)
+
+Если адрес не содержит домена из списка, то выведется просто ссылка без иконки. 
+Если адрес не указан, выведется просто текст
+
 ### 9.2. Ссылка на источник в тексте
+
+```
++p()
+    |Номер после этого текста ссылается на источник из списка полезных ссылок
+    +link-to-source(listToRead, 1)
+```
+
+![](http://image.prntscr.com/image/4d00e36d7fa24b8fa6863819a7197875.png)
 
 ## 10. Списки
 
+Для создания списка нужно сначала определить массив пунктов:
+
+```
+-
+    var simpleList = [
+        'First', 'secound'
+    ]
+```
+
 ### 10.1. Простой неупорядоченный список
+
+```
++list("Simple unordered list", simpleList)
+```
 
 ### 10.2. Простой неупорядоченный список, каждый элемент списка начинается с большой буквы
 
+```
++listCap("Simple unordered list, first letter of each item is capitalized", simpleList)
+```
+
 ### 10.3. Простой упорядоченный список
+
+```
++listOrd("Simple ordered list", simpleList)
+```
 
 ### 10.4. Простой упорядоченный список, каждый элемент списка начинается с большой буквы
 
+```
++listOrdCap("Simple ordered list, first letter of each item is capitalized", simpleList)
+```
+
+![](http://image.prntscr.com/image/6cadbfc72aa545deb9d811e6e7cdc7d2.png)
+
 ## 11. Gif
+
+Миксин для гифки позволяет добавить элемент управления (возможность запустить когда нужно, остановить и перезапустить воспроизведение)
+
+Принимает название файла. Файл нужно разместить в `/static/images/gif/`
+
+```
++gif('Responsive')
+```
+
+Превью:
+
+![](http://image.prntscr.com/image/4e14c539c281406c931c1ba37adf6531.png)
+
+Воспроизведение:
+
+![](http://image.prntscr.com/image/aa009f59ddeb4ebf868bda5125862d82.png)
