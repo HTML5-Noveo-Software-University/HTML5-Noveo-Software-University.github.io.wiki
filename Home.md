@@ -149,6 +149,25 @@ block main
 Режим лекций
 ![](http://image.prntscr.com/image/1ffe2e6ce30347518a12b53b35662f1c.png)
 
+### Центрированный блок на слайде
+
+Модификаторы  центрируют блок в режиме слайдов .-centered (60% ширины) и .-centered-wide (80%). В обычном режиме - 100%.
+
+```
+.slide(id=subthemes.structure.href)
+    h2.h2.-subtheme-h= subthemes.structure.title
+    .-centered
+        +code('html').
+```
+
+### Большой отступ
+
+Модификатор .-pushed-down добавляет в обычном режиме большой margin-top, в режиме слайдов - небольшой margin-top. Можно применять прямо ко слайду:
+
+```
+.slide.-pushed-down
+```
+
 ## 3. Режим слайдов
 
 ### 3.1. Заголовки
@@ -255,6 +274,12 @@ Escaping происходит автоматически внутри микси
 ```
 +code('html').
     <div>Ololo</div>
+```
+
+Инлайн (текст черного цвета, жирный):
+```
++inline-html()
+    <!DOCTYPE html>
 ```
 
 ### 5.2. CSS
@@ -529,3 +554,32 @@ Escaping происходит автоматически внутри микси
 Воспроизведение:
 
 ![](http://image.prntscr.com/image/aa009f59ddeb4ebf868bda5125862d82.png)
+
+## 12. Figure для изображения
+
+```
++figure('Critical Rendering Path', conf.page, 'critical_rendering_path.png', listToRead, 5)
+```
+Первый аргумент - название, второй - лекция (можно использовать `conf.page`), третий и четвертый - не обязательные, нужны для ссылки на источник. 
+
+В примере путь будет `static/images/pages/html-basics/critical_rendering_path.png`
+
+![](http://image.prntscr.com/image/4197ba54c22b4b0bb9b00a3046b8271d.png)
+
+## 13. Объяснение строк кода
+
+Когда нужно объяснить, что происходит на определенной строке во фрагменте кода, можно использовать миксин:
+
+```
++line(6)
+```
+Он выведет надпись "line 6 - " и выделит ее цветом:
+![](http://image.prntscr.com/image/e5fe1e3bdb4e47f485c92fc1d8d28887.png)
+
+## 14. Пробел
+
+Иногда нужно добавить пробел в конце или начале строки, чтобы его не порезал индент или сборщик. Тогда пригодится миксин:
+
+```
++space()
+```
